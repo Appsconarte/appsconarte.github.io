@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "podcasts": [
+    { "nombre": "ASMR en Español · Leslie ASMR", "url": "https://feeds.redcircle.com/5c9a0b90-8b80-4870-91d4-7edda223a357" },
+    { "nombre": "Meditación y cuentos · Alcyonia", "url": "https://alcyonia.com/podcast/es.xml" },
+    { "nombre": "Coco Casts: ASMR en Español", "url": "https://anchor.fm/s/5353acfc/podcast/rss" },
+    { "nombre": "Noa ASMR", "url": "https://anchor.fm/s/118d48e24/podcast/rss" },
+    { "nombre": "Lectora ASMR", "url": "https://anchor.fm/s/2e630898/podcast/rss" }
+  ],
+  "canales": [
+    { "nombre": "Asmr with Sasha", "id": "UCzp8yn9rUEHL-jqJdSFEONw" },
+    { "nombre": "Mol ASMR", "id": "UC3zdAaknTPGOAKPfymWJn_w" },
+    { "nombre": "Ale ASMR", "id": "UCjyp2TjwAsIxts1N0vbbpSA" },
+    { "nombre": "ASMR Susurros para Dormir", "id": "UCT-SN-CnbiHoZpVPskKRUOg" }
+  ]
+}
